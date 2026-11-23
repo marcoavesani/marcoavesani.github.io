@@ -11,7 +11,7 @@ author_profile: true
 
 {%include base_path %}
 
-*Last updated: November 22, 2026*
+*Last updated: November 23, 2026*
 
 ## Preprints
 
