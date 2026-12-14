@@ -11,7 +11,7 @@ author_profile: true
 
 {%include base_path %}
 
-*Last updated: December 13, 2026*
+*Last updated: December 14, 2026*
 
 ## Preprints
 
@@ -44,8 +44,8 @@ author_profile: true
 * Matías Rubén Bolaños, Edoardo Rossi, Federico Berra, Alberto De Toni, Ilektra Karakosta-Amarantidou, Daniel Christian Lawo, Costantino Agnesi, **Marco Avesani**, Andrea Stanco, Francesco Vedovato, Paolo Villoresi, Giuseppe Vallone - *"GHz-rate polarization-based QKD system for fiber and satellite applications"* - Optica Quantum (2026) \\
 [ArXiv](https://arxiv.org/abs/2602.08908){: .btn .btn--info}  [Journal](https://doi.org/10.1364/OPTICAQ.596140){: .btn .btn--info}
 
-* Kannan Vijayadharan, Matías Rubén Bolaños, **Marco Avesani**, Giuseppe Vallone, Paolo Villoresi, Costantino Agnesi - *"A Sagnac-based arbitrary time-bin state encoder for quantum communication applications"* - EPJ Quantum Technology 12, 129 (2025) (2025) \\
-[ArXiv](https://arxiv.org/abs/2506.08971){: .btn .btn--info}
+* Kannan Vijayadharan, Matías Rubén Bolaños, **Marco Avesani**, Giuseppe Vallone, Paolo Villoresi, Costantino Agnesi - *"A Sagnac-based arbitrary time-bin state encoder for quantum communication applications"* - EPJ Quantum Technology (2025) \\
+[ArXiv](https://arxiv.org/abs/2506.08971){: .btn .btn--info}  [Journal](https://doi.org/10.1140/epjqt/s40507-025-00428-0){: .btn .btn--info}
 
 * Federico Berra, Matías Rubén Bolaños, Alberto De Toni, Kannan Vijayadharan, Costantino Agnesi, **Marco Avesani**, Andrea Stanco, Paolo Villoresi, Giuseppe Vallone - *"General model and modulation strategies for Sagnac-based encoders"* - Physical Review Research (2025) \\
 [ArXiv](https://arxiv.org/abs/2510.11873){: .btn .btn--info}  [Journal](https://doi.org/10.1103/q2sy-sw7h){: .btn .btn--info}
@@ -83,8 +83,8 @@ author_profile: true
 * Matteo Padovan, Giulio Foletto, Lorenzo Coccia, **Marco Avesani**, Paolo Villoresi, Giuseppe Vallone - *"Secure and robust randomness with sequential quantum measurements"* - npj Quantum Information (2023) \\
 [ArXiv](https://arxiv.org/abs/2309.12286){: .btn .btn--info}  [Journal](https://doi.org/10.1038/s41534-024-00879-w){: .btn .btn--info}
 
-* Federico Berra, Costantino Agnesi, Andrea Stanco, **Marco Avesani**, Michal Kuklewski, Daniel Matter, Paolo Villoresi, Giuseppe Vallone - *"Synchronization of quantum communication over an optical classical communication channel"* - Applied Optics (2023) \\
-[ArXiv](https://arxiv.org/abs/2306.17603){: .btn .btn--info}  [Journal](https://doi.org/10.1364/AO.500416){: .btn .btn--info}
+* Federico Berra, Costantino Agnesi, Andrea Stanco, **Marco Avesani**, Michal Kuklewski, Daniel Matter, Paolo Villoresi, Giuseppe Vallone - *"Synchronization of quantum communication over an optical classical communication channel"* - Applied Optics 62, 7994 (2023) (2023) \\
+[ArXiv](https://arxiv.org/abs/2306.17603){: .btn .btn--info}
 
 * Davide Scalcon, Costantino Agnesi, **Marco Avesani**, Luca Calderaro, Giulio Foletto, Andrea Stanco, Giuseppe Vallone, Paolo Villoresi - *"Cross-encoded quantum key distribution exploiting time-bin and polarization states with qubit-based synchronization"* - Adv. Quantum Tech 2200051 (2022) (2021) \\
 [ArXiv](https://arxiv.org/abs/2111.13383){: .btn .btn--info}
