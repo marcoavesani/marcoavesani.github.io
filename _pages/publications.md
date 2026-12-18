@@ -11,15 +11,12 @@ author_profile: true
 
 {%include base_path %}
 
-*Last updated: December 17, 2026*
+*Last updated: December 18, 2026*
 
 ## Preprints
 
 * Mattia Sabatini, Carles Roch i Carceller, Tommaso Bertapelle, Andrea Peri, Giulio Gualandi, Matías Rubén Bolaños, Yoann Piétri, Giacomo Corrielli, Paolo Villoresi, Giuseppe Vallone, Roberto Osellame, Armin Tavakoli, **Marco Avesani** - *"Efficient Energy-Constrained Semi-Device-Independent QRNG with an Integrated Heterodyne Receiver"* - arXiv (2026) \\
 [ArXiv](https://arxiv.org/abs/2606.23231){: .btn .btn--info}
-
-* Andrea Pompermaier, Kannan Vijayadharan, Costantino Agnesi, **Marco Avesani**, Giuseppe Vallone, Paolo Villoresi - *"GHz-rate all-fiber active polarization state analyzer for quantum protocols"* - arXiv (2026) \\
-[ArXiv](https://arxiv.org/abs/2607.09597){: .btn .btn--info}
 
 * Edoardo Rossi, Ilektra Karakosta-Amarantidou, Matteo Padovan, Marco Nardi, **Marco Avesani**, Francesco Bruno Leonardo Santagiustina, Marco Taffarello, Antonio Vanzo, Stefano Bonora, Giuseppe Vallone, Paolo Villoresi, Francesco Vedovato - *"Intermodal quantum key distribution over an 18 km free-space channel with adaptive optics and room-temperature detectors"* (2026) \\
 [ArXiv](https://arxiv.org/abs/2602.16680){: .btn .btn--info}
@@ -40,6 +37,9 @@ author_profile: true
 [ArXiv](https://arxiv.org/abs/2510.16867){: .btn .btn--info}
 
 ## Peer-reviewed Journals
+
+* Andrea Pompermaier, Kannan Vijayadharan, Costantino Agnesi, **Marco Avesani**, Giuseppe Vallone, Paolo Villoresi - *"GHz-rate all-fiber active polarization state analyzer for quantum protocols"* - Optica Quantum (2026) \\
+[ArXiv](https://arxiv.org/abs/2607.09597){: .btn .btn--info}
 
 * Matías Rubén Bolaños, Edoardo Rossi, Federico Berra, Alberto De Toni, Ilektra Karakosta-Amarantidou, Daniel Christian Lawo, Costantino Agnesi, **Marco Avesani**, Andrea Stanco, Francesco Vedovato, Paolo Villoresi, Giuseppe Vallone - *"GHz-rate polarization-based QKD system for fiber and satellite applications"* - Optica Quantum (2026) \\
 [ArXiv](https://arxiv.org/abs/2602.08908){: .btn .btn--info}  [Journal](https://doi.org/10.1364/OPTICAQ.596140){: .btn .btn--info}
@@ -63,25 +63,25 @@ author_profile: true
 [ArXiv](https://arxiv.org/abs/2507.11175){: .btn .btn--info}  [Journal](https://doi.org/10.1364/OPTICAQ.579856){: .btn .btn--info}
 
 * Mattia Sabatini, Tommaso Bertapelle, Paolo Villoresi, Giuseppe Vallone, **Marco Avesani** - *"Hybrid encoder for discrete and continuous variable QKD"* - Adv Quantum Technol. 2025, 2400522 (2024) \\
-[ArXiv](https://arxiv.org/abs/2408.17412){: .btn .btn--info}
+[ArXiv](https://arxiv.org/abs/2408.17412){: .btn .btn--info}  [Journal](https://doi.org/10.1002/qute.202400522){: .btn .btn--info}
 
-* Tommaso Bertapelle, **Marco Avesani**, Alberto Santamato, Alberto Montanaro, Marco Chiesa, Davide Rotta, Massimo Artiglia, Vito Sorianello, Francesco Testa, Gabriele De Angelis, Giampiero Contestabile, Giuseppe Vallone, Marco Romagnoli, Paolo Villoresi - *"High-speed Source-Device-Independent Quantum Random Number Generator on a Chip"* - Optica Quantum 3, 111-118 (2025) (2023) \\
-[ArXiv](https://arxiv.org/abs/2305.12472){: .btn .btn--info}
+* Tommaso Bertapelle, **Marco Avesani**, Alberto Santamato, Alberto Montanaro, Marco Chiesa, Davide Rotta, Massimo Artiglia, Vito Sorianello, Francesco Testa, Gabriele De Angelis, Giampiero Contestabile, Giuseppe Vallone, Marco Romagnoli, Paolo Villoresi - *"High-speed Source-Device-Independent Quantum Random Number Generator on a Chip"* - Optica Quantum (2023) \\
+[ArXiv](https://arxiv.org/abs/2305.12472){: .btn .btn--info}  [Journal](https://doi.org/10.1364/OPTICAQ.529746){: .btn .btn--info}
 
 * Francesco Picciariello, Ilektra Karakosta-Amarantidou, Edoardo Rossi, **Marco Avesani**, Giulio Foletto, Luca Calderaro, Giuseppe Vallone, Paolo Villoresi, Francesco Vedovato - *"Intermodal quantum key distribution field trial with active switching between fiber and free-space channels"* - EPJ Quantum Technol. (2023) \\
 [ArXiv](https://arxiv.org/abs/2310.17441){: .btn .btn--info}  [Journal](https://doi.org/10.1140/epjqt/s40507-025-00306-9){: .btn .btn--info}
 
-* Francesco Picciariello, Francesco Vedovato, Davide Orsucci, Pablo Nahuel Dominguez, Thomas Zechel, **Marco Avesani**, Matteo Padovan, Giulio Foletto, Luca Calderaro, Daniele Dequal, Amita Shrestha, Ludwig Blumel, Johann Furthner, Giuseppe Vallone, Paolo Villoresi, Tobias D. Schmidt, Florian Moll - *"International time transfer between precise timing facilities secured with a quantum key distribution network"* - GPS solutions 28, 48 (2024) (2023) \\
-[ArXiv](https://arxiv.org/abs/2305.01554){: .btn .btn--info}
+* Francesco Picciariello, Francesco Vedovato, Davide Orsucci, Pablo Nahuel Dominguez, Thomas Zechel, **Marco Avesani**, Matteo Padovan, Giulio Foletto, Luca Calderaro, Daniele Dequal, Amita Shrestha, Ludwig Blumel, Johann Furthner, Giuseppe Vallone, Paolo Villoresi, Tobias D. Schmidt, Florian Moll - *"International time transfer between precise timing facilities secured with a quantum key distribution network"* - GPS solutions (2023) \\
+[ArXiv](https://arxiv.org/abs/2305.01554){: .btn .btn--info}  [Journal](https://doi.org/10.1007/s10291-023-01580-9){: .btn .btn--info}
 
-* Davide Scalcon, Elisa Bazzani, Giuseppe Vallone, Paolo Villoresi, **Marco Avesani** - *"Low-error encoder for time-bin and decoy states for quantum key distribution"* - npj Quantum Information 11, 22 (2025) (2023) \\
-[ArXiv](https://arxiv.org/abs/2311.02059){: .btn .btn--info}
+* Davide Scalcon, Elisa Bazzani, Giuseppe Vallone, Paolo Villoresi, **Marco Avesani** - *"Low-error encoder for time-bin and decoy states for quantum key distribution"* - npj Quantum Information (2023) \\
+[ArXiv](https://arxiv.org/abs/2311.02059){: .btn .btn--info}  [Journal](https://doi.org/10.1038/s41534-024-00923-9){: .btn .btn--info}
 
 * Federico Berra, Costantino Agnesi, Andrea Stanco, **Marco Avesani**, Sebastiano Cocchi, Paolo Villoresi, Giuseppe Vallone - *"Modular source for near-infrared quantum communication"* - EPJ Quantum Technol. 10, 27 (2023) (2023) \\
 [ArXiv](https://arxiv.org/abs/2301.12882){: .btn .btn--info}
 
-* Matteo Padovan, Giulio Foletto, Lorenzo Coccia, **Marco Avesani**, Paolo Villoresi, Giuseppe Vallone - *"Secure and robust randomness with sequential quantum measurements"* - npj Quantum Information 10, 94 (2024) (2023) \\
-[ArXiv](https://arxiv.org/abs/2309.12286){: .btn .btn--info}
+* Matteo Padovan, Giulio Foletto, Lorenzo Coccia, **Marco Avesani**, Paolo Villoresi, Giuseppe Vallone - *"Secure and robust randomness with sequential quantum measurements"* - npj Quantum Information (2023) \\
+[ArXiv](https://arxiv.org/abs/2309.12286){: .btn .btn--info}  [Journal](https://doi.org/10.1038/s41534-024-00879-w){: .btn .btn--info}
 
 * Federico Berra, Costantino Agnesi, Andrea Stanco, **Marco Avesani**, Michal Kuklewski, Daniel Matter, Paolo Villoresi, Giuseppe Vallone - *"Synchronization of quantum communication over an optical classical communication channel"* - Applied Optics (2023) \\
 [ArXiv](https://arxiv.org/abs/2306.17603){: .btn .btn--info}  [Journal](https://doi.org/10.1364/AO.500416){: .btn .btn--info}
