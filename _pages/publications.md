@@ -11,9 +11,12 @@ author_profile: true
 
 {%include base_path %}
 
-*Last updated: December 21, 2026*
+*Last updated: December 22, 2026*
 
 ## Preprints
+
+* Thomas Liege, Tommaso Bertapelle, Alexis Rosio, Giuseppe Vallone, Eleni Diamanti, Paolo Villoresi, **Marco Avesani**, Yoann Piétri - *"A self-monitoring CV-QKD transceiver architecture with integrated quantum random number generation"* - arXiv (2026) \\
+[ArXiv](https://arxiv.org/abs/2612.34449){: .btn .btn--info}
 
 * Mattia Sabatini, Carles Roch i Carceller, Tommaso Bertapelle, Andrea Peri, Giulio Gualandi, Matías Rubén Bolaños, Yoann Piétri, Giacomo Corrielli, Paolo Villoresi, Giuseppe Vallone, Roberto Osellame, Armin Tavakoli, **Marco Avesani** - *"Efficient Energy-Constrained Semi-Device-Independent QRNG with an Integrated Heterodyne Receiver"* - arXiv (2026) \\
 [ArXiv](https://arxiv.org/abs/2606.23231){: .btn .btn--info}
@@ -83,8 +86,8 @@ author_profile: true
 * Matteo Padovan, Giulio Foletto, Lorenzo Coccia, **Marco Avesani**, Paolo Villoresi, Giuseppe Vallone - *"Secure and robust randomness with sequential quantum measurements"* - npj Quantum Information (2023) \\
 [ArXiv](https://arxiv.org/abs/2309.12286){: .btn .btn--info}  [Journal](https://doi.org/10.1038/s41534-024-00879-w){: .btn .btn--info}
 
-* Federico Berra, Costantino Agnesi, Andrea Stanco, **Marco Avesani**, Michal Kuklewski, Daniel Matter, Paolo Villoresi, Giuseppe Vallone - *"Synchronization of quantum communication over an optical classical communication channel"* - Applied Optics (2023) \\
-[ArXiv](https://arxiv.org/abs/2306.17603){: .btn .btn--info}  [Journal](https://doi.org/10.1364/AO.500416){: .btn .btn--info}
+* Federico Berra, Costantino Agnesi, Andrea Stanco, **Marco Avesani**, Michal Kuklewski, Daniel Matter, Paolo Villoresi, Giuseppe Vallone - *"Synchronization of quantum communication over an optical classical communication channel"* - Applied Optics 62, 7994 (2023) (2023) \\
+[ArXiv](https://arxiv.org/abs/2306.17603){: .btn .btn--info}
 
 * Davide Scalcon, Costantino Agnesi, **Marco Avesani**, Luca Calderaro, Giulio Foletto, Andrea Stanco, Giuseppe Vallone, Paolo Villoresi - *"Cross-encoded quantum key distribution exploiting time-bin and polarization states with qubit-based synchronization"* - Adv. Quantum Tech 2200051 (2022) (2021) \\
 [ArXiv](https://arxiv.org/abs/2111.13383){: .btn .btn--info}
