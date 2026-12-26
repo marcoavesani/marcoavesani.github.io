@@ -11,7 +11,7 @@ author_profile: true
 
 {%include base_path %}
 
-*Last updated: December 25, 2026*
+*Last updated: December 26, 2026*
 
 ## Preprints
 
@@ -83,8 +83,8 @@ author_profile: true
 * Federico Berra, Costantino Agnesi, Andrea Stanco, **Marco Avesani**, Sebastiano Cocchi, Paolo Villoresi, Giuseppe Vallone - *"Modular source for near-infrared quantum communication"* - EPJ Quantum Technol. 10, 27 (2023) (2023) \\
 [ArXiv](https://arxiv.org/abs/2301.12882){: .btn .btn--info}
 
-* Matteo Padovan, Giulio Foletto, Lorenzo Coccia, **Marco Avesani**, Paolo Villoresi, Giuseppe Vallone - *"Secure and robust randomness with sequential quantum measurements"* - npj Quantum Information 10, 94 (2024) (2023) \\
-[ArXiv](https://arxiv.org/abs/2309.12286){: .btn .btn--info}
+* Matteo Padovan, Giulio Foletto, Lorenzo Coccia, **Marco Avesani**, Paolo Villoresi, Giuseppe Vallone - *"Secure and robust randomness with sequential quantum measurements"* - npj Quantum Information (2023) \\
+[ArXiv](https://arxiv.org/abs/2309.12286){: .btn .btn--info}  [Journal](https://doi.org/10.1038/s41534-024-00879-w){: .btn .btn--info}
 
 * Federico Berra, Costantino Agnesi, Andrea Stanco, **Marco Avesani**, Michal Kuklewski, Daniel Matter, Paolo Villoresi, Giuseppe Vallone - *"Synchronization of quantum communication over an optical classical communication channel"* - Applied Optics 62, 7994 (2023) (2023) \\
 [ArXiv](https://arxiv.org/abs/2306.17603){: .btn .btn--info}
